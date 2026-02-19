@@ -26,7 +26,7 @@ class TestReader extends Reader
     /**
      * @var string[]
      */
-    public $locales;
+    public readonly array  $locales;
 
     /**
      * @param string   $filename
